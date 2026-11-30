@@ -5,656 +5,503 @@
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <title>Junwon Seo</title>
   <meta name="author" content="Junwon Seo">
+  <meta name="description" content="Junwon Seo is a PhD student at the Carnegie Mellon University Robotics Institute, advised by Andrea Bajcsy, working on making generalist robots robust under uncertainty.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://junwon.me/">
+  <meta property="og:title" content="Junwon Seo">
+  <meta property="og:description" content="Junwon Seo is a PhD student at the Carnegie Mellon University Robotics Institute, advised by Andrea Bajcsy, working on making generalist robots robust under uncertainty.">
+  <meta property="og:image" content="https://junwon.me/media/junwon_profile.jpg">
+  <meta name="twitter:card" content="summary">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=2">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=15">
   <link rel="icon" type="image/png" href="media/junwon_profile.png">
 </head>
 
 <body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
+  <main class="page">
 
-          <!-- Intro -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr style="padding:0px">
-                <td style="padding:2.5%;width:63%;vertical-align:middle">
-                  <p style="text-align:center">
-                    <name>Junwon Seo</name>
-                  </p>
-                  <p>
-                    I am a PhD student in the Robotics Institute at Carnegie Mellon University (CMU), advised by Prof. <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>.
-                  </p>
-                  <p>
-                    I work at the intersection of robotics, machine learning, and information theory to build robots that can operate <i>robustly</i> under <i>uncertainty</i>. I am particularly interested in quantifying and mitigating uncertainty in learning-based robotic systems (e.g., world models, robotic policies), leveraging information-theoretic methods (e.g., uncertainty quantification) and decision-theoretic methods (e.g., robust control), with applications to embodied AI systems such as robotic manipulation and autonomous navigation.
-                  </p>
-                  <p>
-                    Before joining CMU, I was a research officer at the Defense AI Center of the <a href="https://www.add.re.kr/eps">Agency for Defense Development (ADD)</a>, where I researched uncertainty-aware navigation in complex and unknown environments. I completed my bachelor's degree (<i>Summa Cum Laude</i>) in <a href="https://cse.snu.ac.kr/en">Computer Science and Engineering</a> at the <a href="https://en.snu.ac.kr/">Seoul National University (SNU)</a>.
-                  </p>
-                  <p style="text-align:center">
-                    <a href="mailto:junwonse@andrew.cmu.edu">Email</a> &nbsp;|&nbsp;
-                    <a href="https://drive.google.com/file/d/1nqPR7afxp84ENYenL1kQP5aNZKrWCxox/view?usp=sharing">CV</a> &nbsp;|&nbsp;
-                    <a href="https://github.com/junwon-vision">GitHub</a> &nbsp;|&nbsp;
-                    <a href="https://scholar.google.com/citations?user=dLHzusUAAAAJ&hl=en">Google Scholar</a> &nbsp;|&nbsp;
-                    <a href="https://www.youtube.com/@given_one/">YouTube</a> &nbsp;|&nbsp;
-                    <a href="https://www.linkedin.com/in/seo-junwon">LinkedIn</a>
-                  </p>
-                </td>
-                <td style="padding:2.5%;width:40%;max-width:40%">
-                  <a href="media/junwon_profile.png"><img style="width:100%;max-width:100%;border-radius:15%" alt="profile photo" src="media/junwon_profile.png"></a>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+    <!-- Section links -->
+    <nav class="toc" aria-label="Sections">
+      <a href="#news">News</a>
+      <div class="toc-group">
+        <a href="#publications">Publications</a>
+        <div class="toc-menu">
+          <a href="#generalist-robots">Robust Generalist Robots</a>
+          <a href="#open-world-autonomy">Uncertainty-aware Autonomy in Open-world</a>
+        </div>
+      </div>
+      <div class="toc-group">
+        <a href="#projects">Past Projects</a>
+        <div class="toc-menu">
+          <a href="#off-road-navigation">Off-road Navigation</a>
+          <a href="#reconstruction">3D Reconstruction</a>
+        </div>
+      </div>
+      <a href="https://drive.google.com/file/d/1nqPR7afxp84ENYenL1kQP5aNZKrWCxox/view?usp=sharing">CV</a>
+    </nav>
 
-          <!-- News -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:100%;vertical-align:middle">
-                  <heading><b>News</b></heading>
-                  <p>
-                  <ul class="fa-ul">
+    <!-- Intro -->
+    <header class="intro">
+      <h1 class="name">Junwon Seo</h1>
+      <div class="intro-text">
+        <p>I am a PhD student in the Robotics Institute at Carnegie Mellon University (CMU), <span class="nowrap">advised by Prof. <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>.</span></p>
+        <p>I work on making generalist robots <i>robust</i> under <i>uncertainty</i>. I focus on handling uncertainty in learning-based robotic systems (e.g., world models, robotic policies), leveraging information-theoretic methods (e.g., uncertainty quantification) and decision-theoretic methods (e.g., robust control), with applications to embodied AI systems such as robotic manipulation and autonomous navigation.</p>
+        <p>Before joining CMU, I was a research officer at the Defense AI Center of the <a href="https://www.add.re.kr/eps">Agency for Defense Development (ADD)</a>, where I researched uncertainty-aware navigation in complex and unknown environments. I completed my bachelor's degree (<i>Summa Cum Laude</i>) in <a href="https://cse.snu.ac.kr/en">Computer Science and Engineering</a> at the <a href="https://en.snu.ac.kr/">Seoul National University (SNU)</a>.</p>
+      </div>
+      <div class="intro-photo"><img alt="profile photo" src="media/junwon_profile.jpg" width="420" height="480"></div>
+      <p class="contact">
+        <a href="mailto:junwonse@andrew.cmu.edu">Email</a> &nbsp;|&nbsp;
+        <a href="https://github.com/junwon-vision">GitHub</a> &nbsp;|&nbsp;
+        <a href="https://scholar.google.com/citations?user=dLHzusUAAAAJ&hl=en">Google Scholar</a> &nbsp;|&nbsp;
+        <a href="https://www.youtube.com/@given_one/">YouTube</a> &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/seo-junwon">LinkedIn</a>
+      </p>
+    </header>
 
-                    <li><img src="media/new_animated.gif">
-                      <i class="fa fa-chevron-right"></i><p style="display:inline;color:#f18800;">[Oct 2026]</p> New preprint on arXiv! <a href="https://junwon.me/LatentDisturbance/">LUCID</a> (<b>L</b>atent-space <b>U</b>ncertainty-<b>C</b>alibrated <b>I</b>n-distribution <b>D</b>isturbance) models latent-space disturbances in world models for robust decision-making.</li>
+    <!-- News -->
+    <section id="news">
+      <h2>News</h2>
+      <ul class="fa-ul">
 
-                    <li><img src="media/new_animated.gif">
-                      <i class="fa fa-chevron-right"></i><p style="display:inline;color:#f18800;">[Sep 2026]</p> I organized the <a href="https://rethinking-uncertainty.github.io/">Rethinking Uncertainty for Modern Robotics Paradigms</a> workshop at <a href="https://2026.ieee-iros.org/">IROS 2026</a>. Recordings of the invited talks and panel discussion are available <a href="https://rethinking-uncertainty.github.io/#recordings">here</a>.</li>
+        <li><img src="media/new_animated.gif">
+          <i class="fa fa-chevron-right"></i><p style="display:inline;color:#f18800;">[Oct 2026]</p> New preprint on arXiv! <a href="https://junwon.me/LatentDisturbance/">LUCID</a> (<b>L</b>atent-space <b>U</b>ncertainty-<b>C</b>alibrated <b>I</b>n-distribution <b>D</b>isturbance) models latent-space disturbances in world models for robust decision-making.</li>
 
-                    <li><img src="media/new_animated.gif">
-                      <i class="fa fa-chevron-right"></i><p style="display:inline;color:#f18800;">[Sep 2026]</p> One paper accepted to <a href="https://www.corl.org/">CoRL 2026</a>! <a href="https://junwon.me/StressDream/">StressDream</a> steers video world models toward plausible, high-impact outcomes by optimizing noise of the diffusion-based video world models at inference time, enabling robust evaluation and improvement of robotic policies. See the <a href="https://junwon.me/StressDream/">project page</a>.</li>
+        <li><img src="media/new_animated.gif">
+          <i class="fa fa-chevron-right"></i><p style="display:inline;color:#f18800;">[Sep 2026]</p> I organized the <a href="https://rethinking-uncertainty.github.io/">Rethinking Uncertainty for Modern Robotics Paradigms</a> workshop at <a href="https://2026.ieee-iros.org/">IROS 2026</a>. Recordings of the invited talks and panel discussion are available <a href="https://rethinking-uncertainty.github.io/#recordings">here</a>.</li>
 
-                    <li><i class="fa fa-chevron-right"></i><strong>[July 2026]</strong> I gave my research qualifier talk on "Robust Visuomotor Policy Learning in Uncertain World Models", and became a <i>master</i> officially. See video <a href="https://youtu.be/FjnFmO2QXuI?si=YLvBdyCoYh79dkT8">here</a>.</li>
+        <li><img src="media/new_animated.gif">
+          <i class="fa fa-chevron-right"></i><p style="display:inline;color:#f18800;">[Sep 2026]</p> One paper accepted to <a href="https://www.corl.org/">CoRL 2026</a>! <a href="https://junwon.me/StressDream/">StressDream</a> steers video world models toward plausible, high-impact outcomes by optimizing noise of the diffusion-based video world models at inference time, enabling robust evaluation and improvement of robotic policies. See the <a href="https://junwon.me/StressDream/">project page</a>.</li>
 
-                    <li><i class="fa fa-chevron-right"></i><strong>[Mar 2026]</strong> I gave a guest lecture on "Implementing Uncertainty Quantification for Robotics" in the <a href="https://abajcsy.github.io/embodied-ai-safety/">Embodied Artificial Intelligence Safety (16-886)</a> at CMU. Lecture materials: [<a href="https://github.com/junwon-vision/eais_uq">code</a>] [<a href="https://github.com/junwon-vision/eais_uq/blob/main/uq.ipynb">tutorial notebook</a>].</li>
+        <li><i class="fa fa-chevron-right"></i><strong>[July 2026]</strong> I gave my research qualifier talk on "Robust Visuomotor Policy Learning in Uncertain World Models", and became a <i>master</i> officially. See video <a href="https://youtu.be/FjnFmO2QXuI?si=YLvBdyCoYh79dkT8">here</a>.</li>
 
-                      <li><i class="fa fa-chevron-right"></i><strong>[Feb 2026]</strong> One paper accepted to <a href="https://www.ieee-icra.org/">ICRA 2026</a>! <a href="https://arxiv.org/abs/2509.19555">AnySafe</a> is a constraint-parameterized latent safety filter that can adapt to user-specified safety constraints at runtime.</li>
+      </ul>
+      <details class="older-news">
+        <summary><span class="show">Show older news</span><span class="hide">Hide older news</span></summary>
+        <ul class="fa-ul">
+          <li><i class="fa fa-chevron-right"></i><strong>[Mar 2026]</strong> I gave a guest lecture on "Implementing Uncertainty Quantification for Robotics" in the <a href="https://abajcsy.github.io/embodied-ai-safety/">Embodied Artificial Intelligence Safety (16-886)</a> at CMU. Lecture materials: [<a href="https://github.com/junwon-vision/eais_uq">code</a>] [<a href="https://github.com/junwon-vision/eais_uq/blob/main/uq.ipynb">tutorial notebook</a>].</li>
 
-                      <li><i class="fa fa-chevron-right"></i><strong>[Jan 2026]</strong> One paper accepted to RA-L! <a href="https://arxiv.org/abs/2509.11964">E2-BKI</a> is an uncertainty-aware semantic mapping using Gaussian representations and Evidential Deep Learning.</li>
+          <li><i class="fa fa-chevron-right"></i><strong>[Feb 2026]</strong> One paper accepted to <a href="https://www.ieee-icra.org/">ICRA 2026</a>! <a href="https://arxiv.org/abs/2509.19555">AnySafe</a> is a constraint-parameterized latent safety filter that can adapt to user-specified safety constraints at runtime.</li>
 
-                      <li><i class="fa fa-chevron-right"></i><strong>[Nov 2025]</strong> One paper accepted to <a href="https://wacv.thecvf.com/">WACV 2026</a>! <a href="https://arxiv.org/abs/2409.16073">OW-Rep</a> is an open world object detection framework that jointly detects unknown objects and learns instance embeddings, enabling the detector to capture fine-grained semantic relationships between instances that are useful for downstream tasks.</li>
+          <li><i class="fa fa-chevron-right"></i><strong>[Jan 2026]</strong> One paper accepted to RA-L! <a href="https://arxiv.org/abs/2509.11964">E2-BKI</a> is an uncertainty-aware semantic mapping using Gaussian representations and Evidential Deep Learning.</li>
 
-                    <li><i class="fa fa-chevron-right"></i><strong>[Jul 2025]</strong> One paper accepted to <a href="https://www.corl.org/">CoRL 2025</a>! <a href="https://cmu-intentlab.github.io/UNISafe/">UNISafe</a> is an uncertainty-aware latent safety filter that unifies reachability analysis in a latent world model with OOD detection to proactively steer robots away from both known and out-of-distribution failures.</li>
+          <li><i class="fa fa-chevron-right"></i><strong>[Nov 2025]</strong> One paper accepted to <a href="https://wacv.thecvf.com/">WACV 2026</a>! <a href="https://arxiv.org/abs/2409.16073">OW-Rep</a> is an open world object detection framework that jointly detects unknown objects and learns instance embeddings, enabling the detector to capture fine-grained semantic relationships between instances that are useful for downstream tasks.</li>
 
-                  </ul>
-                  <details class="older-news">
-                    <summary><span class="show">Show older news</span><span class="hide">Hide older news</span></summary>
-                  <ul class="fa-ul">
-                    <li><i class="fa fa-chevron-right"></i><strong>[Sep 2024]</strong> I started my PhD in the Robotics Institute at Carnegie Mellon University (CMU), happily advised by Prof. <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>.</li>
+          <li><i class="fa fa-chevron-right"></i><strong>[Jul 2025]</strong> One paper accepted to <a href="https://www.corl.org/">CoRL 2025</a>! <a href="https://cmu-intentlab.github.io/UNISafe/">UNISafe</a> is an uncertainty-aware latent safety filter that unifies reachability analysis in a latent world model with OOD detection to proactively steer robots away from both known and out-of-distribution failures.</li>
 
-                    <li><i class="fa fa-chevron-right"></i><strong>[Jul 2024]</strong> Two papers accepted to <a href="https://iros2024-abudhabi.org/">IROS 2024</a>! One is using evidential deep learning for uncertainty-aware semantic mapping (selected as <span style="color:red;">Best Cognitive Paper Finalist</span>), and the other is using meta-learning for online adaptation of traversability cost maps for off-road navigation.</li>
+          <li><i class="fa fa-chevron-right"></i><strong>[Sep 2024]</strong> I started my PhD in the Robotics Institute at Carnegie Mellon University (CMU), happily advised by Prof. <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>.</li>
 
-                    <li><i class="fa fa-chevron-right"></i><strong>[May 2024]</strong> I finished my military service in Agency for Defense Development (ADD) as a Research Officer for National Defense (ROND), where I researched uncertainty-aware navigation in unstructured and unknown environments. Junwon is free!</li>
+          <li><i class="fa fa-chevron-right"></i><strong>[Jul 2024]</strong> Two papers accepted to <a href="https://iros2024-abudhabi.org/">IROS 2024</a>! One is using evidential deep learning for uncertainty-aware semantic mapping (selected as <span style="color:red;">Best Cognitive Paper Finalist</span>), and the other is using meta-learning for online adaptation of traversability cost maps for off-road navigation.</li>
 
-                    <li><i class="fa fa-chevron-right"></i><strong>[May 2024]</strong> Presented three papers at <a href="https://www.ieee-icra.org">ICRA 2024</a>! Our <a href="https://arxiv.org/abs/2305.18896">RA-L paper</a> introduces self-supervised traversability estimation for off-road environments; <a href="https://arxiv.org/abs/2309.08152">another work</a> explores domain adaptive object detection in real-world adverse weather; and <a href="https://arxiv.org/abs/2405.06265">a workshop paper</a> proposes uncertainty-aware semantic mapping using Dempster-Shafer theory of evidence.</li>
+          <li><i class="fa fa-chevron-right"></i><strong>[May 2024]</strong> I finished my military service in Agency for Defense Development (ADD) as a Research Officer for National Defense (ROND), where I researched uncertainty-aware navigation in unstructured and unknown environments. Junwon is free!</li>
 
-                    <li><i class="fa fa-chevron-right"></i><strong>[Oct 2023]</strong> Presented my RA-L paper on learning vehicle-specific traversability with self-supervised learning at <a href="https://2023.ieee-iros.org/">IROS 2023</a>.</li>
+          <li><i class="fa fa-chevron-right"></i><strong>[May 2024]</strong> Presented three papers at <a href="https://www.ieee-icra.org">ICRA 2024</a>! Our <a href="https://arxiv.org/abs/2305.18896">RA-L paper</a> introduces self-supervised traversability estimation for off-road environments; <a href="https://arxiv.org/abs/2309.08152">another work</a> explores domain adaptive object detection in real-world adverse weather; and <a href="https://arxiv.org/abs/2405.06265">a workshop paper</a> proposes uncertainty-aware semantic mapping using Dempster-Shafer theory of evidence.</li>
 
-                    <li><i class="fa fa-chevron-right"></i><strong>[Mar 2023]</strong> Our paper on bridging active exploration and uncertainty-aware deployment accepted to <a href="https://roboticsconference.org/">RSS 2023</a>!</li>
-                  </ul>
-                  </details>
-                  </p>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+          <li><i class="fa fa-chevron-right"></i><strong>[Oct 2023]</strong> Presented my RA-L paper on learning vehicle-specific traversability with self-supervised learning at <a href="https://2023.ieee-iros.org/">IROS 2023</a>.</li>
 
-          <!-- Publications -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:20px;padding-bottom:0px;width:100%;vertical-align:middle">
-                  <heading><b>Publications</b></heading>
-                  <p><i>* indicates equal contribution</i></p>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+          <li><i class="fa fa-chevron-right"></i><strong>[Mar 2023]</strong> Our paper on bridging active exploration and uncertainty-aware deployment accepted to <a href="https://roboticsconference.org/">RSS 2023</a>!</li>
+        </ul>
+      </details>
+    </section>
 
-          <!-- Publication entries -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <!-- Publications -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <p class="note"><i>* indicates equal contribution</i></p>
 
-            <!-- LatentDisturbance -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper" style="height:100%;justify-content:center;">
-                    <video class="pub-image" muted autoplay loop playsinline>
-                      <source src="media/latentdisturbance.mp4" type="video/mp4">
-                    </video>
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://junwon.me/LatentDisturbance/">
-                    <papertitle>Modeling Latent Disturbances for Robust Decision-Making in World Models</papertitle>
-                  </a>
-                  <br>
-                  <strong><u>Junwon Seo</u></strong>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>
-                  <br>
-                  <em>arXiv</em>, 2026
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2610.07599"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-website" href="https://junwon.me/LatentDisturbance/"><i class="fa fa-external-link"></i> website</a>
-                  &nbsp
-                  <a class="button-code" href="https://github.com/CMU-IntentLab/LatentDisturbance"><i class="fa fa-github"></i> code</a>
-                  <p></p>
-                  <p>Modeling latent-space disturbances as plausible but pessimistic perturbations to learned world model dynamics, enabling robust policy steering directly in the latent space.</p>
-                </td>
-              </tr>
-            </tbody>
+      <h3 id="generalist-robots">Robust Generalist Robots</h3>
 
-            <!-- StressDream -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper" style="height:100%;justify-content:center;">
-                    <div class="venue-badge">CoRL</div>
-                    <img src='media/stressdream.gif' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://junwon.me/StressDream/">
-                    <papertitle><span style="font-style: italic;">StressDream</span>: Steering Video World Models for Robust Policy Evaluation and Improvement</papertitle>
-                  </a>
-                  <br>
-                  <strong><u>Junwon Seo</u></strong>, <a href="https://sushantveer.github.io/">Sushant Veer</a>, <a href="https://thomasrantian.github.io/">Ran Tian</a>, <a href="https://wenhao.pub/">Wenhao Ding</a>, <a href="https://research.nvidia.com/person/apoorva-sharma">Apoorva Sharma</a>, <a href="https://faculty.washington.edu/kymleung/">Karen Leung</a>, <a href="https://research.nvidia.com/person/ed-schmerling">Edward Schmerling</a>, <a href="https://web.stanford.edu/~pavone/index.html">Marco Pavone</a>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>
-                  <br>
-                  <em>Conference on Robot Learning (<strong>CoRL</strong>)</em>, 2026
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2606.00267"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-website" href="https://junwon.me/StressDream/"><i class="fa fa-external-link"></i> website</a>
-                  &nbsp
-                  <a class="button-code" href="https://github.com/CMU-IntentLab/StressDream"><i class="fa fa-github"></i> code</a>
-                  <p></p>
-                  <p>Steering video world models toward plausible, high-impact outcomes, enabling robust evaluation and improvement of robotic policies.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- LatentDisturbance -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <video class="pub-image" width="600" height="664" muted autoplay loop playsinline>
+            <source src="media/thumbs/latentdisturbance.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="pub-text">
+          <a href="https://junwon.me/LatentDisturbance/"><papertitle>Modeling Latent Disturbances for Robust Decision-Making in World Models</papertitle></a>
+          <div class="pub-authors"><strong><u>Junwon Seo</u></strong>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a></div>
+          <div class="pub-venue"><em>arXiv</em>, 2026</div>
+          <p class="pub-desc">Modeling latent-space disturbances as plausible but pessimistic perturbations to learned world model dynamics, enabling robust policy steering directly in the latent space.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2610.07599"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://junwon.me/LatentDisturbance/"><i class="fa fa-external-link"></i> website</a>
+            <a class="button-code" href="https://github.com/CMU-IntentLab/LatentDisturbance"><i class="fa fa-github"></i> code</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- AnySafe -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:30%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">ICRA</div>
-                    <img src='media/anysafe.png' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://any-safe.github.io/">
-                    <papertitle><span style="font-style: italic;">AnySafe</span>: Adapting Latent Safety Filters at Runtime via Safety Constraint Parameterization in the Latent Space</papertitle>
-                  </a>
-                  <br>
-                  Sankalp Agrawal*, <strong><u>Junwon Seo</u></strong>*, <a href="https://kensukenk.github.io/">Kensuke Nakamura</a>, <a href="https://thomasrantian.github.io/">Ran Tian</a>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>
-                  <br>
-                  <em>IEEE International Conference on Robotics and Automation (<strong>ICRA</strong>)</em>, 2026
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2509.19555"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-website" href="https://any-safe.github.io/"><i class="fa fa-external-link"></i> website</a>
-                  <p></p>
-                  <p>Constraint-parameterized latent safety filters that can adapt to user-specified safety constraints at runtime.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- ProgressProbe -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <video class="pub-image" width="798" height="616" muted autoplay loop playsinline>
+            <source src="media/thumbs/progressprobe.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="pub-text">
+          <a href="https://praxis-cornell.github.io/progress-probe.github.io/"><papertitle>Progress Probes <i>P</i><sup>2</sup>: Lightweight Runtime Monitoring for Vision-Language-Action Models</papertitle></a>
+          <div class="pub-authors"><a href="https://atikshb.github.io/">Atiksh Bhardwaj</a>, Edward W. Duan, <strong><u>Junwon Seo</u></strong>, Prithwish Dan, <a href="https://www.cs.cornell.edu/~weichiu/">Wei-Chiu Ma</a>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>, <a href="https://pculbertson.github.io/">Preston Culbertson</a></div>
+          <div class="pub-venue"><em>arXiv</em>, 2026</div>
+          <p class="pub-desc">Linear probes that decode task progress from a VLA's own internal activations, enabling lightweight runtime failure detection without failure data or external foundation models.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2610.31613"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://praxis-cornell.github.io/progress-probe.github.io/"><i class="fa fa-external-link"></i> website</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- E2-BKI -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">RA-L</div>
-                    <img src='media/e2bki.gif' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://kjyoung.github.io/Homepage/#/Projects/E2-BKI">
-                    <papertitle><span style="font-style: italic;">E2-BKI</span>: Evidential Ellipsoidal Bayesian Kernel Inference for Uncertainty-aware Gaussian Semantic Mapping</papertitle>
-                  </a>
-                  <br>
-                  Junyoung Kim, Minsik Jeon, Jihong Min, Kiho Kwak, <strong><u>Junwon Seo</u></strong>
-                  <br>
-                  <em>IEEE Robotics and Automation Letters (<strong>RA-L</strong>)</em>, 2026
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2509.11964"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-website" href="https://kjyoung.github.io/Homepage/#/Projects/E2-BKI"><i class="fa fa-external-link"></i> website</a>
-                  <p></p>
-                  <p>Evidential Ellipsoidal Bayesian Kernel Inference for uncertainty-aware continuous 3D semantic mapping.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- StressDream -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <video class="pub-image" width="600" height="654" muted autoplay loop playsinline>
+            <source src="media/thumbs/stressdream.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="pub-text">
+          <a href="https://junwon.me/StressDream/"><papertitle><span style="font-style: italic;">StressDream</span>: Steering Video World Models for Robust Policy Evaluation and Improvement</papertitle></a>
+          <div class="pub-authors"><strong><u>Junwon Seo</u></strong>, <a href="https://sushantveer.github.io/">Sushant Veer</a>, <a href="https://thomasrantian.github.io/">Ran Tian</a>, <a href="https://wenhao.pub/">Wenhao Ding</a>, <a href="https://research.nvidia.com/person/apoorva-sharma">Apoorva Sharma</a>, <a href="https://faculty.washington.edu/kymleung/">Karen Leung</a>, <a href="https://research.nvidia.com/person/ed-schmerling">Edward Schmerling</a>, <a href="https://web.stanford.edu/~pavone/index.html">Marco Pavone</a>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a></div>
+          <div class="pub-venue"><em>Conference on Robot Learning (<strong>CoRL</strong>)</em>, 2026</div>
+          <p class="pub-desc">Steering video world models toward plausible, high-impact outcomes, enabling robust evaluation and improvement of robotic policies.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2606.00267"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://junwon.me/StressDream/"><i class="fa fa-external-link"></i> website</a>
+            <a class="button-code" href="https://github.com/CMU-IntentLab/StressDream"><i class="fa fa-github"></i> code</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- UNISafe -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">CoRL</div>
-                    <img src='media/UNISafe.gif' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://cmu-intentlab.github.io/UNISafe/">
-                    <papertitle><span style="font-style: italic;">UNISafe</span>: Uncertainty-aware Latent Safety Filters for Avoiding Out-of-Distribution Failures</papertitle>
-                  </a>
-                  <br>
-                  <strong><u>Junwon Seo</u></strong>, <a href="https://kensukenk.github.io/">Kensuke Nakamura</a>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a>
-                  <br>
-                  <em>Conference on Robot Learning (<strong>CoRL</strong>)</em>, 2025
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://www.arxiv.org/abs/2505.00779"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-website" href="https://cmu-intentlab.github.io/UNISafe/"><i class="fa fa-external-link"></i> website</a>
-                  &nbsp
-                  <a class="button-talk" href="https://youtu.be/Li9jCixTPXw"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
-                  <p></p>
-                  <p>Uncertainty-aware latent safety filters that unify reachability analysis in a latent world model with OOD detection to prevent both known and unseen safety hazards.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- AnySafe -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <img src="media/thumbs/anysafe.webp" class="pub-image" width="640" height="467" alt="" loading="lazy">
+        </div>
+        <div class="pub-text">
+          <a href="https://any-safe.github.io/"><papertitle><span style="font-style: italic;">AnySafe</span>: Adapting Latent Safety Filters at Runtime via Safety Constraint Parameterization in the Latent Space</papertitle></a>
+          <div class="pub-authors">Sankalp Agrawal*, <strong><u>Junwon Seo</u></strong>*, <a href="https://kensukenk.github.io/">Kensuke Nakamura</a>, <a href="https://thomasrantian.github.io/">Ran Tian</a>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a></div>
+          <div class="pub-venue"><em>IEEE International Conference on Robotics and Automation (<strong>ICRA</strong>)</em>, 2026</div>
+          <p class="pub-desc">Constraint-parameterized latent safety filters that can adapt to user-specified safety constraints at runtime.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2509.19555"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://any-safe.github.io/"><i class="fa fa-external-link"></i> website</a>
+            <a class="button-code" href="https://github.com/CMU-IntentLab/AnySafeReachability"><i class="fa fa-github"></i> code</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- OW-Rep -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">WACV</div>
-                    <img src="media/OW-Rep.png" class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://sunohlee.github.io/OW-Rep/">
-                    <papertitle>OW-Rep: Open World Object Detection with Instance Representation Learning</papertitle>
-                  </a>
-                  <br>
-                  Sunoh Lee*, Minsik Jeon*, Jihong Min, <strong><u>Junwon Seo</u></strong>
-                  <br>
-                  <em>IEEE/CVF Winter Conference on Applications of Computer Vision (<strong>WACV</strong>)</em>, 2026
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2409.16073"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-website" href="https://sunohlee.github.io/OW-Rep/"><i class="fa fa-external-link"></i> website</a>
-                  <p></p>
-                  <p>Open World Object Detection framework that jointly detects unknown objects and learns instance embeddings.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- UNISafe -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <video class="pub-image" width="640" height="360" muted autoplay loop playsinline>
+            <source src="media/thumbs/UNISafe.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="pub-text">
+          <a href="https://cmu-intentlab.github.io/UNISafe/"><papertitle><span style="font-style: italic;">UNISafe</span>: Uncertainty-aware Latent Safety Filters for Avoiding Out-of-Distribution Failures</papertitle></a>
+          <div class="pub-authors"><strong><u>Junwon Seo</u></strong>, <a href="https://kensukenk.github.io/">Kensuke Nakamura</a>, <a href="https://www.cs.cmu.edu/~abajcsy/">Andrea Bajcsy</a></div>
+          <div class="pub-venue"><em>Conference on Robot Learning (<strong>CoRL</strong>)</em>, 2025</div>
+          <p class="pub-desc">Uncertainty-aware latent safety filters that unify reachability analysis in a latent world model with OOD detection to prevent both known and unseen safety hazards.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://www.arxiv.org/abs/2505.00779"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://cmu-intentlab.github.io/UNISafe/"><i class="fa fa-external-link"></i> website</a>
+            <a class="button-code" href="https://github.com/CMU-IntentLab/UNISafe"><i class="fa fa-github"></i> code</a>
+            <a class="button-talk" href="https://youtu.be/Li9jCixTPXw"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- Evidential Semantic Mapping -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">IROS</div>
-                    <img src='media/evisem.jpg' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://kjyoung.github.io/Homepage/#/Projects/Evidential-Semantic-Mapping">
-                    <papertitle>Evidential Semantic Mapping in Off-road Environments with Uncertainty-aware Bayesian Kernel Inference</papertitle>
-                  </a>
-                  <br>
-                  Junyoung Kim*, <strong><u>Junwon Seo</u></strong>*, Jihong Min
-                  <br>
-                  <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (<strong>IROS</strong>)</em>, 2024
-                  <br>
-                  <strong><span style="color:blue;">(Best Cognitive Paper Finalist)</span></strong>
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2403.14138"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-website" href="https://kjyoung.github.io/Homepage/#/Projects/Evidential-Semantic-Mapping"><i class="fa fa-external-link"></i> website</a>
-                  &nbsp
-                  <a class="button-talk" href="https://youtu.be/5cYY5c25GqE"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
-                  <p></p>
-                  <p>Uncertainty-aware semantic BKI mapping framework for robust deployments in off-road environments using Evidential Deep Learning.</p>
-                </td>
-              </tr>
-            </tbody>
+      <h3 id="open-world-autonomy">Uncertainty-aware Autonomy in Open-world</h3>
 
-            <!-- METAVerse -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">IROS</div>
-                    <img src='media/metaverse_concept.png' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://arxiv.org/abs/2307.13991">
-                    <papertitle>METAVerse: Meta-Learning Traversability Cost Map for Off-Road Navigation</papertitle>
-                  </a>
-                  <br>
-                  <strong><u>Junwon Seo</u></strong>, <a href="https://taekyung.me/">Taekyung Kim</a>, Seongyong Ahn, Kiho Kwak
-                  <br>
-                  <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (<strong>IROS</strong>)</em>, 2024
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2307.13991"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-talk" href="https://youtu.be/4rIAMM1ZKMo"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
-                  <p></p>
-                  <p>Meta-learning framework for learning a global model that accurately predicts off-road terrain traversability.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- E2-BKI -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <video class="pub-image" width="400" height="226" muted autoplay loop playsinline>
+            <source src="media/thumbs/e2bki.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="pub-text">
+          <a href="https://kjyoung.github.io/Homepage/#/Projects/E2-BKI"><papertitle><span style="font-style: italic;">E2-BKI</span>: Evidential Ellipsoidal Bayesian Kernel Inference for Uncertainty-aware Gaussian Semantic Mapping</papertitle></a>
+          <div class="pub-authors"><a href="https://kjyoung.github.io/Homepage/">Junyoung Kim</a>, <a href="https://msjeon.me/">Minsik Jeon</a>, Jihong Min, Kiho Kwak, <strong><u>Junwon Seo</u></strong></div>
+          <div class="pub-venue"><em>IEEE Robotics and Automation Letters (<strong>RA-L</strong>)</em>, 2026</div>
+          <p class="pub-desc">Evidential Ellipsoidal Bayesian Kernel Inference for uncertainty-aware continuous 3D semantic mapping.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2509.11964"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://kjyoung.github.io/Homepage/#/Projects/E2-BKI"><i class="fa fa-external-link"></i> website</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- UFO -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">IV</div>
-                    <img src='media/ufo.png' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://arxiv.org/abs/2403.02642">
-                    <papertitle>Scalable Off-road Semantic Terrain Map Estimation using Uncertainty-aware LiDAR-Camera Fusion</papertitle>
-                  </a>
-                  <br>
-                  Ohn Kim*, <strong><u>Junwon Seo</u></strong>*, Seongyong Ahn, Chong Hui Kim
-                  <br>
-                  <em>IEEE Intelligent Vehicles Symposium (<strong>IV</strong>)</em>, 2024
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2403.02642"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  <p></p>
-                  <p>UFO: Uncertainty-aware LiDAR-image Fusion for Off-road Semantic Terrain Map Estimation.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- OW-Rep -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <img src="media/thumbs/OW-Rep.webp" class="pub-image" width="640" height="625" alt="" loading="lazy">
+        </div>
+        <div class="pub-text">
+          <a href="https://sunohlee.github.io/OW-Rep/"><papertitle>OW-Rep: Open World Object Detection with Instance Representation Learning</papertitle></a>
+          <div class="pub-authors">Sunoh Lee*, <a href="https://msjeon.me/">Minsik Jeon</a>*, Jihong Min, <strong><u>Junwon Seo</u></strong></div>
+          <div class="pub-venue"><em>IEEE/CVF Winter Conference on Applications of Computer Vision (<strong>WACV</strong>)</em>, 2026</div>
+          <p class="pub-desc">Open World Object Detection framework that jointly detects unknown objects and learns instance embeddings.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2409.16073"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://sunohlee.github.io/OW-Rep/"><i class="fa fa-external-link"></i> website</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- DA-RAW -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">ICRA</div>
-                    <img src='media/da-raw.gif' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://arxiv.org/abs/2309.08152">
-                    <papertitle>DA-RAW: Domain Adaptive Object Detection for Real-World Adverse Weather Conditions</papertitle>
-                  </a>
-                  <br>
-                  Minsik Jeon*, <strong><u>Junwon Seo</u></strong>*, Jihong Min
-                  <br>
-                  <em>IEEE International Conference on Robotics and Automation (<strong>ICRA</strong>)</em>, 2024
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2309.08152"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-talk" href="https://youtu.be/vsUSrFsbuu8"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
-                  <p></p>
-                  <p>Unsupervised domain adaptation for robust object detection in real-world adverse weather conditions.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- Evidential Semantic Mapping -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <img src="media/thumbs/evisem.webp" class="pub-image" width="640" height="483" alt="" loading="lazy">
+        </div>
+        <div class="pub-text">
+          <a href="https://kjyoung.github.io/Homepage/#/Projects/Evidential-Semantic-Mapping"><papertitle>Evidential Semantic Mapping in Off-road Environments with Uncertainty-aware Bayesian Kernel Inference</papertitle></a>
+          <div class="pub-authors"><a href="https://kjyoung.github.io/Homepage/">Junyoung Kim</a>*, <strong><u>Junwon Seo</u></strong>*, Jihong Min</div>
+          <div class="pub-venue"><em>IEEE/RSJ International Conference on Intelligent Robots and Systems (<strong>IROS</strong>)</em>, 2024</div>
+          <div class="pub-award">(Best Cognitive Paper Finalist)</div>
+          <p class="pub-desc">Uncertainty-aware semantic BKI mapping framework for robust deployments in off-road environments using Evidential Deep Learning.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2403.14138"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://kjyoung.github.io/Homepage/#/Projects/Evidential-Semantic-Mapping"><i class="fa fa-external-link"></i> website</a>
+            <a class="button-talk" href="https://youtu.be/5cYY5c25GqE"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- RSS 2023 -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">RSS</div>
-                    <img src='media/rss.png' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://www.taekyung.me/rss2023-bridging">
-                    <papertitle>Bridging Active Exploration and Uncertainty-Aware Deployment Using Probabilistic Ensemble Neural Network Dynamics</papertitle>
-                  </a>
-                  <br>
-                  <a href="https://taekyung.me/">Taekyung Kim</a>*, Jungwi Mun*, <strong><u>Junwon Seo</u></strong>, Beomsu Kim, Seongil Hong
-                  <br>
-                  <em>Robotics: Science and Systems (<strong>RSS</strong>)</em>, 2023
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2305.12240"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-website" href="https://www.taekyung.me/rss2023-bridging"><i class="fa fa-external-link"></i> website</a>
-                  &nbsp
-                  <a class="button-talk" href="https://youtu.be/JdAbYxbIvJA"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
-                  <p></p>
-                  <p>Active exploration for learning vehicle dynamics model and uncertainty-aware deployment.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- METAVerse -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <img src="media/thumbs/metaverse_concept.webp" class="pub-image" width="640" height="689" alt="" loading="lazy">
+        </div>
+        <div class="pub-text">
+          <a href="https://arxiv.org/abs/2307.13991"><papertitle>METAVerse: Meta-Learning Traversability Cost Map for Off-Road Navigation</papertitle></a>
+          <div class="pub-authors"><strong><u>Junwon Seo</u></strong>, <a href="https://taekyung.me/">Taekyung Kim</a>, Seongyong Ahn, Kiho Kwak</div>
+          <div class="pub-venue"><em>IEEE/RSJ International Conference on Intelligent Robots and Systems (<strong>IROS</strong>)</em>, 2024</div>
+          <p class="pub-desc">Meta-learning framework for learning a global model that accurately predicts off-road terrain traversability.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2307.13991"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-talk" href="https://youtu.be/4rIAMM1ZKMo"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- RA-L 2023 - TOSS -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">RA-L</div>
-                    <img src='media/toss.gif' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://arxiv.org/abs/2305.18896">
-                    <papertitle>Learning Off-Road Terrain Traversability with Self-Supervisions Only</papertitle>
-                  </a>
-                  <br>
-                  <strong><u>Junwon Seo</u></strong>, Sungdae Sim, <a href="https://sites.google.com/site/iwshimcv/home/">Inwook Shim</a>
-                  <br>
-                  <em>IEEE Robotics and Automation Letters (<strong>RA-L</strong>)</em>, 2023
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2305.18896"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-talk" href="https://bit.ly/3YdKanw"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
-                  <p></p>
-                  <p>Visual terrain traversability learning in off-road that utilizes only self-supervision without human annotations.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- UFO -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <img src="media/thumbs/ufo.webp" class="pub-image" width="640" height="385" alt="" loading="lazy">
+        </div>
+        <div class="pub-text">
+          <a href="https://arxiv.org/abs/2403.02642"><papertitle>Scalable Off-road Semantic Terrain Map Estimation using Uncertainty-aware LiDAR-Camera Fusion</papertitle></a>
+          <div class="pub-authors">Ohn Kim*, <strong><u>Junwon Seo</u></strong>*, Seongyong Ahn, Chong Hui Kim</div>
+          <div class="pub-venue"><em>IEEE Intelligent Vehicles Symposium (<strong>IV</strong>)</em>, 2024</div>
+          <p class="pub-desc">UFO: Uncertainty-aware LiDAR-image Fusion for Off-road Semantic Terrain Map Estimation.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2403.02642"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- RA-L 2023 - SCATE -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <div class="venue-badge">RA-L</div>
-                    <img src='media/scate.gif' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://arxiv.org/abs/2209.06522">
-                    <papertitle>Scalable Framework for Self-Supervised Traversability Estimation in Unstructured Environments</papertitle>
-                  </a>
-                  <br>
-                  <strong><u>Junwon Seo</u></strong>*, <a href="https://taekyung.me/">Taekyung Kim</a>*, Kiho Kwak, Jihong Min, <a href="https://sites.google.com/site/iwshimcv/home/">Inwook Shim</a>
-                  <br>
-                  <em>IEEE Robotics and Automation Letters (<strong>RA-L</strong>)</em>, 2023
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://arxiv.org/abs/2209.06522"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  &nbsp
-                  <a class="button-talk" href="https://youtu.be/ZZHfD-8OpBg"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
-                  &nbsp
-                  <a class="button-talk" href="https://youtu.be/ytf97BZv2Ig"><i class="fa fa-volume-up" aria-hidden="true"></i> presentation</a>
-                  <p></p>
-                  <p>LiDAR-based self-supervised traversability estimation framework that can be easily scalable to various vehicles and sensor types.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- DA-RAW -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <video class="pub-image" width="640" height="254" muted autoplay loop playsinline>
+            <source src="media/thumbs/da-raw.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="pub-text">
+          <a href="https://arxiv.org/abs/2309.08152"><papertitle>DA-RAW: Domain Adaptive Object Detection for Real-World Adverse Weather Conditions</papertitle></a>
+          <div class="pub-authors"><a href="https://msjeon.me/">Minsik Jeon</a>*, <strong><u>Junwon Seo</u></strong>*, Jihong Min</div>
+          <div class="pub-venue"><em>IEEE International Conference on Robotics and Automation (<strong>ICRA</strong>)</em>, 2024</div>
+          <p class="pub-desc">Unsupervised domain adaptation for robust object detection in real-world adverse weather conditions.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2309.08152"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-talk" href="https://youtu.be/vsUSrFsbuu8"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
+          </div>
+        </div>
+      </div>
 
-            <!-- IEEE Access 2023 -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <div class="pub-image-wrapper">
-                    <!-- <div class="venue-badge">Access</div> -->
-                    <img src='media/acces.png' class="pub-image">
-                  </div>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://ieeexplore.ieee.org/abstract/document/10132443/">
-                    <papertitle>Self-Supervised 3D Traversability Estimation with Proxy Bank Guidance</papertitle>
-                  </a>
-                  <br>
-                  Jihwan Bae*, <strong><u>Junwon Seo</u></strong>*, <a href="https://taekyung.me/">Taekyung Kim</a>, Hae-gon Jeon, Kiho Kwak, <a href="https://sites.google.com/site/iwshimcv/home/">Inwook Shim</a>
-                  <br>
-                  <em><strong>IEEE Access</strong></em>, 2023
-                  <br>
-                  <br>
-                  <a class="button-paper" href="https://ieeexplore.ieee.org/abstract/document/10132443/"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
-                  <p></p>
-                  <p>Handling uncertainty problems in self-supervised traversability estimation with metric learning.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- RSS 2023 -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <img src="media/thumbs/rss.webp" class="pub-image" width="640" height="344" alt="" loading="lazy">
+        </div>
+        <div class="pub-text">
+          <a href="https://www.taekyung.me/rss2023-bridging"><papertitle>Bridging Active Exploration and Uncertainty-Aware Deployment Using Probabilistic Ensemble Neural Network Dynamics</papertitle></a>
+          <div class="pub-authors"><a href="https://taekyung.me/">Taekyung Kim</a>*, Jungwi Mun*, <strong><u>Junwon Seo</u></strong>, Beomsu Kim, Seongil Hong</div>
+          <div class="pub-venue"><em>Robotics: Science and Systems (<strong>RSS</strong>)</em>, 2023</div>
+          <p class="pub-desc">Active exploration for learning vehicle dynamics model and uncertainty-aware deployment.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2305.12240"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-website" href="https://www.taekyung.me/rss2023-bridging"><i class="fa fa-external-link"></i> website</a>
+            <a class="button-talk" href="https://youtu.be/JdAbYxbIvJA"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
+          </div>
+        </div>
+      </div>
 
-          </table>
+      <!-- RA-L 2023 - TOSS -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <video class="pub-image" width="312" height="120" muted autoplay loop playsinline>
+            <source src="media/thumbs/toss.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="pub-text">
+          <a href="https://arxiv.org/abs/2305.18896"><papertitle>Learning Off-Road Terrain Traversability with Self-Supervisions Only</papertitle></a>
+          <div class="pub-authors"><strong><u>Junwon Seo</u></strong>, Sungdae Sim, <a href="https://sites.google.com/site/iwshimcv/home/">Inwook Shim</a></div>
+          <div class="pub-venue"><em>IEEE Robotics and Automation Letters (<strong>RA-L</strong>)</em>, 2023</div>
+          <p class="pub-desc">Visual terrain traversability learning in off-road that utilizes only self-supervision without human annotations.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2305.18896"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-talk" href="https://bit.ly/3YdKanw"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
+          </div>
+        </div>
+      </div>
 
-          <!-- Projects -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:100%;vertical-align:middle">
-                  <heading><b>Projects</b></heading>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+      <!-- RA-L 2023 - SCATE -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <video class="pub-image" width="282" height="142" muted autoplay loop playsinline>
+            <source src="media/thumbs/scate.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="pub-text">
+          <a href="https://arxiv.org/abs/2209.06522"><papertitle>Scalable Framework for Self-Supervised Traversability Estimation in Unstructured Environments</papertitle></a>
+          <div class="pub-authors"><strong><u>Junwon Seo</u></strong>*, <a href="https://taekyung.me/">Taekyung Kim</a>*, Kiho Kwak, Jihong Min, <a href="https://sites.google.com/site/iwshimcv/home/">Inwook Shim</a></div>
+          <div class="pub-venue"><em>IEEE Robotics and Automation Letters (<strong>RA-L</strong>)</em>, 2023</div>
+          <p class="pub-desc">LiDAR-based self-supervised traversability estimation framework that can be easily scalable to various vehicles and sensor types.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://arxiv.org/abs/2209.06522"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+            <a class="button-talk" href="https://youtu.be/ZZHfD-8OpBg"><i class="fa fa-volume-up" aria-hidden="true"></i> video</a>
+            <a class="button-talk" href="https://youtu.be/ytf97BZv2Ig"><i class="fa fa-volume-up" aria-hidden="true"></i> presentation</a>
+          </div>
+        </div>
+      </div>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <!-- APP Project -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='media/app.gif' class="pub-image">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <papertitle>Adaptive Path Planning Based on Situational Awareness and Dynamic Model Learning</papertitle>
-                  <br>
-                  <em>Agency for Defense Development</em>, 2021 - 2024
-                  <p>Perception and control algorithms for off-road navigation: learning-based traversability cost map, semantic terrain classification map, moving object detection and tracking, and vehicle dynamics learning.</p>
-                </td>
-              </tr>
-            </tbody>
+      <!-- IEEE Access 2023 -->
+      <div class="pub">
+        <div class="pub-image-wrapper">
+          <img src="media/thumbs/acces.webp" class="pub-image" width="640" height="190" alt="" loading="lazy">
+        </div>
+        <div class="pub-text">
+          <a href="https://ieeexplore.ieee.org/abstract/document/10132443/"><papertitle>Self-Supervised 3D Traversability Estimation with Proxy Bank Guidance</papertitle></a>
+          <div class="pub-authors">Jihwan Bae*, <strong><u>Junwon Seo</u></strong>*, <a href="https://taekyung.me/">Taekyung Kim</a>, Hae-gon Jeon, Kiho Kwak, <a href="https://sites.google.com/site/iwshimcv/home/">Inwook Shim</a></div>
+          <div class="pub-venue"><em><strong>IEEE Access</strong></em>, 2023</div>
+          <p class="pub-desc">Handling uncertainty problems in self-supervised traversability estimation with metric learning.</p>
+          <div class="pub-links">
+            <a class="button-paper" href="https://ieeexplore.ieee.org/abstract/document/10132443/"><i class="fa fa-file-text" aria-hidden="true"></i> paper</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <!-- TAODAC Project -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='media/taodac.jpg' class="pub-image">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <papertitle>Traversable Area and Object Detection on Adverse Environmental Condition</papertitle>
-                  <br>
-                  <em>Agency for Defense Development</em>, 2021 - 2022
-                  <p>Built an autonomous driving dataset with multi-spectral images and LiDAR in adverse weather conditions and developed a robust traversable area detection and object detection algorithm.</p>
-                </td>
-              </tr>
-            </tbody>
+    <!-- Past projects: collapsed until opened -->
+    <section>
+      <details class="collapsible" id="projects">
+        <summary><h2>Past Projects</h2></summary>
 
-            <!-- ATE Project -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='media/ate.jpg' class="pub-image">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <papertitle>Autonomous Tunnel Exploitation</papertitle>
-                  <br>
-                  <em>Agency for Defense Development</em>, 2021 - 2022
-                  <p>Developed a learning-based traversability map for autonomous robotic exploration under subterranean environments.</p>
-                </td>
-              </tr>
-            </tbody>
+        <h3 id="off-road-navigation">Off-road Navigation</h3>
 
-            <!-- Light Stage Project -->
-            <tbody>
-              <tr onmouseout="ls_stop()" onmouseover="ls_start()">
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <table>
-                    <tr>
-                    <td>
-                      <div>
-                        <video height="150" style="max-width: 100%; max-height: 100%; width: auto" muted autoplay loop>
-                          <source src="media/ls.mp4" type="video/mp4">
-                          Your browser does not support the video tag.
-                        </video>
-                      </div>
-                    </td>
-                    <td>
-                      <div>
-                        <img src='media/ls_image.jpg' width="200" style="max-width: 100%; max-height: 100%; height: auto">
-                      </div>
-                    </td>
-                    </tr>
-                  </table>
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <papertitle>Light Stage</papertitle>
-                  <br>
-                  <em>Morpheus 3D</em>, 2020
-                  <br>
-                  <br>
-                  <p>The light stage system and face normal map reconstruction algorithm for 3D face reconstruction with high fidelity.</p>
-                </td>
-              </tr>
-            </tbody>
+        <!-- APP Project -->
+        <div class="pub">
+          <div class="pub-image-wrapper">
+            <video class="pub-image" width="316" height="130" muted autoplay loop playsinline>
+              <source src="media/thumbs/app.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-text">
+            <papertitle>Adaptive Path Planning Based on Situational Awareness and Dynamic Model Learning</papertitle>
+            <div class="pub-venue"><em>Agency for Defense Development</em>, 2021 - 2024</div>
+            <p class="pub-desc">Perception and control algorithms for off-road navigation: learning-based traversability cost map, semantic terrain classification map, moving object detection and tracking, and vehicle dynamics learning.</p>
+          </div>
+        </div>
 
-            <!-- Hair and Face Scanner Project -->
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src='media/lsjunwon.gif' width="200" style="max-width: 100%; max-height: 100%; height: auto" class="pub-image">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <papertitle>Structured-Light 3D Hair and Face Scanner</papertitle>
-                  <br>
-                  <em>Morpheus 3D</em>, 2019 - 2020
-                  <br>
-                  <br>
-                  <p>A Structured-light 3D scanner for high-quality hair and face geometry reconstruction.</p>
-                </td>
-              </tr>
-            </tbody>
+        <!-- TAODAC Project -->
+        <div class="pub">
+          <div class="pub-image-wrapper">
+            <img src="media/thumbs/taodac.webp" class="pub-image" width="600" height="446" alt="" loading="lazy">
+          </div>
+          <div class="pub-text">
+            <papertitle>Traversable Area and Object Detection on Adverse Environmental Condition</papertitle>
+            <div class="pub-venue"><em>Agency for Defense Development</em>, 2021 - 2022</div>
+            <p class="pub-desc">Built an autonomous driving dataset with multi-spectral images and LiDAR in adverse weather conditions and developed a robust traversable area detection and object detection algorithm.</p>
+          </div>
+        </div>
 
-          </table>
+        <!-- ATE Project -->
+        <div class="pub">
+          <div class="pub-image-wrapper">
+            <img src="media/thumbs/ate.webp" class="pub-image" width="432" height="432" alt="" loading="lazy">
+          </div>
+          <div class="pub-text">
+            <papertitle>Autonomous Tunnel Exploitation</papertitle>
+            <div class="pub-venue"><em>Agency for Defense Development</em>, 2021 - 2022</div>
+            <p class="pub-desc">Developed a learning-based traversability map for autonomous robotic exploration under subterranean environments.</p>
+          </div>
+        </div>
 
-          <!-- Footer -->
-          <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20" style="padding-top:0px;">
-            <tbody>
-              <tr>
-                <td>
-                  <br>
-                  <p align="center" style="font-size:small;color:grey;">
-                    Website template adapted from <a href="https://jonbarron.info/" style="font-size:small;">Jon Barron's website</a>
-                  </p>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+        <h3 id="reconstruction">3D Reconstruction</h3>
 
-          
+        <!-- Light Stage Project -->
+        <div class="pub">
+          <div class="pub-image-wrapper pub-image-pair">
+            <video class="pub-image" width="180" height="320" muted autoplay loop playsinline>
+              <source src="media/thumbs/ls.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <img src="media/thumbs/ls_image.webp" class="pub-image" width="640" height="288" alt="" loading="lazy">
+          </div>
+          <div class="pub-text">
+            <papertitle>Light Stage</papertitle>
+            <div class="pub-venue"><em>Morpheus 3D</em>, 2020</div>
+            <p class="pub-desc">The light stage system and face normal map reconstruction algorithm for 3D face reconstruction with high fidelity.</p>
+          </div>
+        </div>
 
-          
+        <!-- Hair and Face Scanner Project -->
+        <div class="pub">
+          <div class="pub-image-wrapper">
+            <video class="pub-image" width="318" height="320" muted autoplay loop playsinline>
+              <source src="media/thumbs/lsjunwon.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-text">
+            <papertitle>Structured-Light 3D Hair and Face Scanner</papertitle>
+            <div class="pub-venue"><em>Morpheus 3D</em>, 2019 - 2020</div>
+            <p class="pub-desc">A Structured-light 3D scanner for high-quality hair and face geometry reconstruction.</p>
+          </div>
+        </div>
+      </details>
+    </section>
 
-        </td>
-      </tr>
-    </tbody>
-  </table>
+    <!-- Footer -->
+    <footer class="footer">
+      Website template adapted from <a href="https://jonbarron.info/">Jon Barron's website</a>
+    </footer>
 
+  </main>
+
+  <script>
+    // Past Projects starts collapsed. When a link, or the page URL, points at
+    // something inside it, open it first so the jump lands on visible content.
+    function revealTarget(id) {
+      const target = id && document.getElementById(id);
+      const box = target && target.closest("details");
+      if (box && !box.open) {
+        box.open = true;
+        return target;
+      }
+      return null;
+    }
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest('a[href^="#"]');
+      if (link) revealTarget(link.getAttribute("href").slice(1));
+    });
+    const linked = revealTarget(decodeURIComponent(location.hash.slice(1)));
+    if (linked) {
+      // Wait for images so the content above has its final height.
+      window.addEventListener("load", () => linked.scrollIntoView({ behavior: "instant" }));
+    }
+    // Smooth scrolling only for clicks after load (see html.smooth-scroll).
+    window.addEventListener("load", () => document.documentElement.classList.add("smooth-scroll"));
+  </script>
 </body>
 
 </html>

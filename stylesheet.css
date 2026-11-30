@@ -1,4 +1,51 @@
-/*@import url('fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');*/
+:root {
+  --text: #000;
+  --muted: #777;
+  --line: #e2e2e2;
+  --box-border: #555;
+  --link: #0048A6;
+  /* Light blue for venue lines */
+  --venue: hsl(204, 86%, 53%);
+  --orange: #f18800;
+  --page-width: 900px;
+  --photo-width: 256px;
+  --thumb-width: 200px;
+}
+
+/* TeX Gyre Pagella, a free Palatino-style face (GUST Font License, see
+   fonts/GUST-FONT-LICENSE.txt), for systems without Palatino such as Android
+   and Linux. Browsers that have Palatino never download these files. */
+@font-face {
+  font-family: "TeX Gyre Pagella";
+  src: local("TeX Gyre Pagella"), url("fonts/texgyrepagella-regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TeX Gyre Pagella";
+  src: local("TeX Gyre Pagella Bold"), url("fonts/texgyrepagella-bold.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TeX Gyre Pagella";
+  src: local("TeX Gyre Pagella Italic"), url("fonts/texgyrepagella-italic.otf") format("opentype");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TeX Gyre Pagella";
+  src: local("TeX Gyre Pagella Bold Italic"), url("fonts/texgyrepagella-bolditalic.otf") format("opentype");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
 
 html {
   /* Prevent mobile browsers (esp. iOS Safari) from auto-inflating text,
@@ -8,178 +55,262 @@ html {
   text-size-adjust: 100%;
 }
 
+/* Smooth scrolling for in-page links. The script in index.html turns it on
+   after load, so a link that opens the page at a section still lands exactly. */
+html.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
 body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, "TeX Gyre Pagella", serif;
+  font-size: 15.5px;
+  line-height: 1.6;
   /* Avoid horizontal overflow / zoom-out on narrow screens. */
   overflow-x: hidden;
 }
 
 a {
-  color: #0048A6; /*#0099cc;*/ /*#0099cc; */ /*#14A098;*/ /*#0099cc;*/
+  color: var(--link);
   text-decoration: none;
 }
 
 a:focus,
 a:hover {
-  color: #f18800; /* #f18800; */
-  text-decoration: none;
+  color: var(--orange);
 }
 
-body,
-td,
-th,
-tr,
-p,
-a {
-  /*font-family: 'Libre Baskerville', serif;*/
-  /*font-family: 'Poppins', sans-serif; */
-  /*font-family: 'Open Sans', sans-serif;*/
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*font-family: 'Lora', serif;*/
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+
+sup {
+  line-height: 0;
+}
+
+.page {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 20px 24px 24px;
+}
+
+/* Section links: their own band at the top right, ruled off from the intro */
+
+.toc {
+  display: flex;
+  justify-content: flex-end;
+  gap: 28px;
+  padding-bottom: 14px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--line);
   font-size: 15px;
-  line-height: 1.5;
 }
 
-strong {
-  /*font-family: 'Libre Baskerville', serif;*/
-  /*font-family: 'Poppins', sans-serif;*/
-  /*font-family: 'Open Sans', sans-serif;*/
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*font-family: 'Lora', serif;*/
-  font-size: 15px;
+.toc a {
+  color: var(--text);
 }
 
-heading {
-  /*font-family: 'Libre Baskerville', serif;*/
-  /*font-family: 'Poppins', sans-serif; */
-  /*font-family: 'Open Sans', sans-serif;*/
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*font-family: 'Lora', serif;*/
-  font-size: 24px;
+.toc a:focus,
+.toc a:hover {
+  color: var(--orange);
 }
 
-papertitle {
-  /*font-family: 'Libre Baskerville', serif;*/
-  /*font-family: 'Poppins', sans-serif; */
-  /*font-family: 'Open Sans', sans-serif;*/
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*font-family: 'Lora', serif;*/
-  font-size: 15px;
-  font-weight: 700
-}
-
-name {
-  /*font-family: 'Libre Baskerville', serif;*/
-  /*font-family: 'Poppins', sans-serif; */
-  /*font-family: 'Open Sans', sans-serif;*/
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*font-family: 'Lora', serif;*/
-  font-size: 34px;
-}
-
-.one {
-  width: 160px;
-  height: 160px;
+/* Publications and Past Projects open a small menu of their groups. Only on
+   devices that can hover; on phones the top-level links are enough. */
+.toc-group {
   position: relative;
 }
 
-.two {
-  width: 160px;
-  height: 160px;
+.toc-menu {
+  display: none;
   position: absolute;
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
+  top: calc(100% + 10px);
+  right: -14px;
+  z-index: 10;
+  padding: 6px 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
 }
 
-.fade {
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
+/* Bridges the gap above the menu so it stays open while the pointer moves down. */
+.toc-menu::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: 0;
+  right: 0;
+  height: 11px;
 }
 
-span.highlight {
-  background-color: #ffffd0;
+.toc-menu a {
+  display: block;
+  padding: 3px 14px;
+  white-space: nowrap;
 }
 
-.pub-image {
+@media (hover: hover) {
+  .toc-group > a::after {
+    content: "\f107";
+    font-family: FontAwesome;
+    margin-left: 5px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .toc-group:hover .toc-menu,
+  .toc-group:has(:focus-visible) .toc-menu {
+    display: block;
+  }
+}
+
+/* Intro: name across the top, then the bio with the photo beside it starting
+   level with the bio's first line, then the contact links centered underneath */
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--photo-width);
+  column-gap: 48px;
+  align-items: start;
+}
+
+.name {
+  grid-column: 1 / -1;
+  margin: 0 0 16px;
+  font-size: 40px;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.intro-text p {
+  margin: 0 0 12px;
+}
+
+.intro-text p:last-child {
+  margin-bottom: 0;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.intro-photo {
+  /* Lines the photo's top edge up with the tallest letters of the bio's first line. */
+  margin-top: 5px;
+}
+
+.contact {
+  grid-column: 1 / -1;
+  margin: 28px 0 0;
+  text-align: center;
+  /* Only the | separators use this; the links keep the link color. */
+  color: #b5b5b5;
+}
+
+.contact a {
+  white-space: nowrap;
+}
+
+.intro-photo img {
+  display: block;
   width: 100%;
-  border-radius: 5%/10%;
+  height: auto;
+  border-radius: 8px;
 }
 
-.pub-image-wrapper {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
+/* Sections */
+
+section,
+details,
+h3 {
+  scroll-margin-top: 16px;
 }
 
-.venue-badge {
-  background-color: #0091ff;
-  color: white;
-  padding: 4px 8px;
-  border-radius: 4px;
-  font-weight: bold;
-  font-size: 12px;
-  margin-bottom: 8px;
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+h2 {
+  margin: 52px 0 14px;
+  font-size: 26px;
+  line-height: 1.2;
 }
 
-.button-paper, .button-website, .button-talk, .button-code {
-  color: #0048A6;
-  border: 2px solid #0048A6;
-  padding: 4px 8px;
-  border-radius: 4px;
+/* Group headings inside Publications and Past Projects */
+h3 {
+  margin: 32px 0 12px;
+  font-size: 19px;
+  line-height: 1.3;
+}
+
+h2 + h3,
+.note + h3,
+summary + h3 {
+  margin-top: 18px;
+}
+
+/* Past Projects: collapsed by default; its heading is the toggle. */
+.collapsible > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.collapsible > summary::-webkit-details-marker {
+  display: none;
+}
+
+.collapsible > summary h2 {
   display: inline-block;
-  transition: all 0.3s ease;
-  text-decoration: none;
 }
 
-.button-paper:hover, .button-website:hover, .button-talk:hover, .button-code:hover {
-  color: #ffffff;
-  background-color: #0048A6;
+.collapsible > summary h2::after {
+  content: "\f107";
+  font-family: FontAwesome;
+  margin-left: 10px;
+  font-size: 22px;
+  font-weight: normal;
+  color: var(--muted);
 }
 
-.button-paper i, .button-website i, .button-talk i, .button-code i {
-  margin-right: 4px;
+.collapsible[open] > summary h2::after {
+  content: "\f106";
 }
+
+.collapsible > summary:hover h2::after {
+  color: var(--orange);
+}
+
+/* News */
 
 .fa-ul {
   list-style: none;
+  margin: 0;
   padding-left: 0;
 }
 
 .fa-ul li {
   position: relative;
-  padding-left: 1.8em;
-  margin-bottom: 8px;
+  padding-left: 1.5em;
+  margin-bottom: 10px;
 }
 
 .fa-ul li i.fa {
   position: absolute;
   left: 0;
-  color: #0048A6;
-  top: 0.2em;
-}
-
-/* Style author links in publications as gray */
-td[style*="padding:20px"] a:not(.button-paper):not(.button-website):not(.button-talk) {
-  color: #0048A6;
-}
-
-td[style*="padding:20px"] a:not(.button-paper):not(.button-website):not(.button-talk):hover {
-  color: #f18800;
+  top: 6px;
+  font-size: 13px;
+  color: var(--link);
 }
 
 .older-news summary {
   list-style: none;
   cursor: pointer;
   display: inline-block;
-  color: #0048A6;
-  transition: color 0.2s ease;
+  color: var(--link);
 }
 
 .older-news summary:hover {
-  color: #f18800;
+  color: var(--orange);
 }
 
 .older-news summary::-webkit-details-marker {
@@ -207,4 +338,195 @@ td[style*="padding:20px"] a:not(.button-paper):not(.button-website):not(.button-
 
 .older-news ul {
   margin-top: 12px;
+}
+
+/* Publications and projects: one outlined entry each, image left, text right */
+
+.note {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+
+.pub {
+  display: grid;
+  grid-template-columns: var(--thumb-width) minmax(0, 1fr);
+  column-gap: 32px;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid var(--box-border);
+  border-radius: 6px;
+}
+
+.pub + .pub {
+  margin-top: 12px;
+}
+
+.pub-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+
+.pub-text {
+  line-height: 1.5;
+}
+
+papertitle {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+/* Linked paper titles stay black and turn orange on hover, like other links. */
+a papertitle {
+  color: var(--text);
+}
+
+a:hover papertitle,
+a:focus-visible papertitle {
+  color: var(--orange);
+}
+
+.pub-authors {
+  margin-top: 4px;
+  color: var(--link);
+}
+
+.pub-venue {
+  margin-top: 3px;
+  color: var(--venue);
+}
+
+.pub-award {
+  color: #c00;
+  font-weight: bold;
+}
+
+.pub-desc {
+  margin: 8px 0 0;
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pub-links a {
+  display: inline-block;
+  padding: 0 12px;
+  border: 1px solid var(--link);
+  border-radius: 4px;
+  color: var(--link);
+  font-size: 14.5px;
+  line-height: 28px;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.pub-links a:hover,
+.pub-links a:focus-visible {
+  background-color: var(--link);
+  color: #fff;
+}
+
+.pub-links i {
+  margin-right: 4px;
+}
+
+/* Light Stage: a portrait video next to a wide still. Each item grows in
+   proportion to its aspect ratio (360x640, 1819x817) so both share one height. */
+.pub-image-pair {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pub-image-pair video {
+  flex: 0.5625 1 0;
+  min-width: 0;
+}
+
+.pub-image-pair img {
+  flex: 2.2264 1 0;
+  min-width: 0;
+}
+
+.footer {
+  margin: 64px 0 8px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* 404 page */
+.ood {
+  padding-top: 18vh;
+  text-align: center;
+}
+
+.ood .name {
+  margin-bottom: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.smooth-scroll {
+    scroll-behavior: auto;
+  }
+
+  .pub-links a {
+    transition: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding: 24px 16px 16px;
+  }
+
+  .name {
+    font-size: 34px;
+  }
+
+  .toc {
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .intro-photo {
+    order: -1;
+    width: 160px;
+    margin: 0 0 20px;
+  }
+
+  /* The links wrap here; hide the | separators so none dangles at a line end. */
+  .contact {
+    margin-top: 20px;
+    color: transparent;
+  }
+
+  h2 {
+    margin-top: 44px;
+  }
+
+  .pub {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 12px;
+    padding: 14px;
+  }
+
+  .pub-image-wrapper {
+    max-width: 360px;
+  }
+
+  /* Keep tall figures from filling the screen; they stay left-aligned. */
+  .pub-image {
+    max-height: 220px;
+    object-fit: contain;
+    object-position: left top;
+  }
 }
