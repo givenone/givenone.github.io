@@ -7,9 +7,9 @@
   /* Light blue for venue lines */
   --venue: hsl(204, 86%, 53%);
   --orange: #f18800;
-  --page-width: 900px;
+  --page-width: 860px;
   --photo-width: 256px;
-  --thumb-width: 200px;
+  --thumb-width: 184px;
 }
 
 /* TeX Gyre Pagella, a free Palatino-style face (GUST Font License, see
@@ -212,14 +212,29 @@ sup {
 
 .contact {
   grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 26px;
   margin: 28px 0 0;
-  text-align: center;
-  /* Only the | separators use this; the links keep the link color. */
-  color: #b5b5b5;
+  font-size: 15px;
 }
 
 .contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   white-space: nowrap;
+}
+
+.contact .fa {
+  font-size: 16px;
+}
+
+.contact .x-icon {
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
 }
 
 .intro-photo img {
@@ -237,8 +252,13 @@ h3 {
   scroll-margin-top: 16px;
 }
 
+main > section {
+  margin-top: 44px;
+  border-top: 1px solid var(--line);
+}
+
 h2 {
-  margin: 52px 0 14px;
+  margin: 36px 0 14px;
   font-size: 26px;
   line-height: 1.2;
 }
@@ -287,64 +307,51 @@ summary + h3 {
   color: var(--orange);
 }
 
-/* News */
+/* News: date column and entry, every item in one scrolling list */
 
-.fa-ul {
+.news-list {
   list-style: none;
   margin: 0;
-  padding-left: 0;
+  padding: 0 10px 0 0;
+  max-height: 340px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #c8c8c8 transparent;
 }
 
-.fa-ul li {
-  position: relative;
-  padding-left: 1.5em;
-  margin-bottom: 10px;
+.news-list::-webkit-scrollbar {
+  width: 6px;
 }
 
-.fa-ul li i.fa {
-  position: absolute;
-  left: 0;
-  top: 6px;
-  font-size: 13px;
-  color: var(--link);
+.news-list::-webkit-scrollbar-thumb {
+  background: #c8c8c8;
+  border-radius: 3px;
 }
 
-.older-news summary {
-  list-style: none;
-  cursor: pointer;
-  display: inline-block;
-  color: var(--link);
+.news-list li {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  column-gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.55;
 }
 
-.older-news summary:hover {
+.news-list li:first-child {
+  padding-top: 0;
+}
+
+.news-list li:last-child {
+  border-bottom: 0;
+}
+
+.news-date {
   color: var(--orange);
+  white-space: nowrap;
 }
 
-.older-news summary::-webkit-details-marker {
-  display: none;
-}
-
-.older-news summary::after {
-  content: "\f107";
-  font-family: FontAwesome;
-  margin-left: 0.4em;
-}
-
-.older-news[open] summary::after {
-  content: "\f106";
-}
-
-.older-news .hide,
-.older-news[open] .show {
-  display: none;
-}
-
-.older-news[open] .hide {
-  display: inline;
-}
-
-.older-news ul {
-  margin-top: 12px;
+.award {
+  color: #c00;
 }
 
 /* Publications and projects: one outlined entry each, image left, text right */
@@ -357,9 +364,9 @@ summary + h3 {
 .pub {
   display: grid;
   grid-template-columns: var(--thumb-width) minmax(0, 1fr);
-  column-gap: 32px;
+  column-gap: 28px;
   align-items: center;
-  padding: 16px;
+  padding: 14px 18px 14px 14px;
   border: 1px solid var(--box-border);
   border-radius: 6px;
 }
@@ -372,7 +379,8 @@ summary + h3 {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 3px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
 }
 
 .pub-text {
@@ -380,7 +388,7 @@ summary + h3 {
 }
 
 papertitle {
-  font-size: 17px;
+  font-size: 16.5px;
   font-weight: bold;
 }
 
@@ -396,11 +404,13 @@ a:focus-visible papertitle {
 
 .pub-authors {
   margin-top: 4px;
+  font-size: 14.5px;
   color: var(--link);
 }
 
 .pub-venue {
-  margin-top: 3px;
+  margin-top: 2px;
+  font-size: 14.5px;
   color: var(--venue);
 }
 
@@ -411,6 +421,7 @@ a:focus-visible papertitle {
 
 .pub-desc {
   margin: 8px 0 0;
+  font-size: 15px;
 }
 
 .pub-links {
@@ -422,12 +433,12 @@ a:focus-visible papertitle {
 
 .pub-links a {
   display: inline-block;
-  padding: 0 12px;
+  padding: 0 11px;
   border: 1px solid var(--link);
   border-radius: 4px;
   color: var(--link);
-  font-size: 14.5px;
-  line-height: 28px;
+  font-size: 14px;
+  line-height: 27px;
   transition: background-color 0.15s, color 0.15s;
 }
 
@@ -518,12 +529,30 @@ a:focus-visible papertitle {
 
   /* The links wrap here; hide the | separators so none dangles at a line end. */
   .contact {
+    justify-content: flex-start;
+    gap: 4px 20px;
     margin-top: 20px;
-    color: transparent;
+  }
+
+  .contact a {
+    padding: 4px 0;
+  }
+
+  .news-list {
+    max-height: 320px;
+  }
+
+  .news-list li {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2px;
+  }
+
+  main > section {
+    margin-top: 36px;
   }
 
   h2 {
-    margin-top: 44px;
+    margin-top: 28px;
   }
 
   .pub {
