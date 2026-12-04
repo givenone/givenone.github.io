@@ -350,6 +350,10 @@ summary + h3 {
   white-space: nowrap;
 }
 
+.news-new {
+  vertical-align: 1px;
+}
+
 .award {
   color: #c00;
 }
