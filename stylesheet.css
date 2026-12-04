@@ -2,12 +2,11 @@
   --text: #000;
   --muted: #777;
   --line: #e2e2e2;
-  --box-border: #555;
   --link: #0048A6;
   /* Light blue for venue lines */
   --venue: hsl(204, 86%, 53%);
   --orange: #f18800;
-  --page-width: 860px;
+  --page-width: 820px;
   --photo-width: 256px;
   --thumb-width: 184px;
 }
@@ -370,13 +369,16 @@ summary + h3 {
   grid-template-columns: var(--thumb-width) minmax(0, 1fr);
   column-gap: 28px;
   align-items: center;
-  padding: 14px 18px 14px 14px;
-  border: 1px solid var(--box-border);
-  border-radius: 6px;
+  padding: 22px 0;
 }
 
+/* No boxes: a hairline between entries, like the news list, separates them. */
 .pub + .pub {
-  margin-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+h3 + .pub {
+  padding-top: 8px;
 }
 
 .pub-image {
@@ -562,7 +564,7 @@ a:focus-visible papertitle {
   .pub {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 12px;
-    padding: 14px;
+    padding: 20px 0;
   }
 
   .pub-image-wrapper {
