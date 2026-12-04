@@ -377,6 +377,14 @@ summary + h3 {
   border-top: 1px solid var(--line);
 }
 
+/* A group that follows papers gets the same divider the papers use, with
+   room above the group name. */
+.pub + h3 {
+  margin-top: 22px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
 h3 + .pub {
   padding-top: 14px;
 }
